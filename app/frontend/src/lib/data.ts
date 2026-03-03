@@ -147,29 +147,29 @@ export interface SimulationScenario {
 // ---------------------------------------------------------------------------
 
 export const MEDICINES: Medicine[] = [
-    { id: "MED001", name: "Paracetamol 500mg", category: "Analgesic", unitPrice: 2.5, criticalLevel: 200, shelfLife: 730 },
-    { id: "MED002", name: "Amoxicillin 250mg", category: "Antibiotic", unitPrice: 8.0, criticalLevel: 150, shelfLife: 365 },
-    { id: "MED003", name: "Metformin 500mg", category: "Antidiabetic", unitPrice: 5.5, criticalLevel: 300, shelfLife: 548 },
-    { id: "MED004", name: "Atorvastatin 20mg", category: "Cardiovascular", unitPrice: 12.0, criticalLevel: 100, shelfLife: 730 },
-    { id: "MED005", name: "Omeprazole 20mg", category: "Gastrointestinal", unitPrice: 6.0, criticalLevel: 250, shelfLife: 548 },
-    { id: "MED006", name: "Amlodipine 5mg", category: "Cardiovascular", unitPrice: 4.5, criticalLevel: 180, shelfLife: 730 },
-    { id: "MED007", name: "Cetirizine 10mg", category: "Antihistamine", unitPrice: 3.0, criticalLevel: 200, shelfLife: 548 },
-    { id: "MED008", name: "Azithromycin 500mg", category: "Antibiotic", unitPrice: 15.0, criticalLevel: 80, shelfLife: 365 },
-    { id: "MED009", name: "Losartan 50mg", category: "Cardiovascular", unitPrice: 7.5, criticalLevel: 150, shelfLife: 730 },
-    { id: "MED010", name: "Ibuprofen 400mg", category: "Analgesic", unitPrice: 3.5, criticalLevel: 250, shelfLife: 548 },
-    { id: "MED011", name: "Ciprofloxacin 500mg", category: "Antibiotic", unitPrice: 10.0, criticalLevel: 120, shelfLife: 365 },
-    { id: "MED012", name: "Salbutamol Inhaler", category: "Respiratory", unitPrice: 18.0, criticalLevel: 60, shelfLife: 365 },
+    { id: "M001", name: "Paracetamol 500mg", category: "Analgesic", unitPrice: 2.5, criticalLevel: 200, shelfLife: 730 },
+    { id: "M002", name: "Amoxicillin 250mg", category: "Antibiotic", unitPrice: 8.0, criticalLevel: 150, shelfLife: 365 },
+    { id: "M003", name: "Metformin 500mg", category: "Antidiabetic", unitPrice: 5.5, criticalLevel: 300, shelfLife: 548 },
+    { id: "M004", name: "Atorvastatin 20mg", category: "Cardiovascular", unitPrice: 12.0, criticalLevel: 100, shelfLife: 730 },
+    { id: "M005", name: "Omeprazole 20mg", category: "Gastrointestinal", unitPrice: 6.0, criticalLevel: 250, shelfLife: 548 },
+    { id: "M006", name: "Amlodipine 5mg", category: "Cardiovascular", unitPrice: 4.5, criticalLevel: 180, shelfLife: 730 },
+    { id: "M007", name: "Cetirizine 10mg", category: "Antihistamine", unitPrice: 3.0, criticalLevel: 200, shelfLife: 548 },
+    { id: "M008", name: "Azithromycin 500mg", category: "Antibiotic", unitPrice: 15.0, criticalLevel: 80, shelfLife: 365 },
+    { id: "M009", name: "Losartan 50mg", category: "Cardiovascular", unitPrice: 7.5, criticalLevel: 150, shelfLife: 730 },
+    { id: "M010", name: "Ibuprofen 400mg", category: "Analgesic", unitPrice: 3.5, criticalLevel: 250, shelfLife: 548 },
+    { id: "M011", name: "Ciprofloxacin 500mg", category: "Antibiotic", unitPrice: 10.0, criticalLevel: 120, shelfLife: 365 },
+    { id: "M012", name: "Salbutamol Inhaler", category: "Respiratory", unitPrice: 18.0, criticalLevel: 60, shelfLife: 365 },
 ];
 
 export const BRANCHES: Branch[] = [
-    { id: "BR001", name: "Central Warehouse", city: "Mumbai", lat: 19.076, lng: 72.8777, capacity: 50000 },
-    { id: "BR002", name: "North District Hub", city: "Delhi", lat: 28.6139, lng: 77.209, capacity: 30000 },
-    { id: "BR003", name: "South Regional Center", city: "Chennai", lat: 13.0827, lng: 80.2707, capacity: 25000 },
-    { id: "BR004", name: "East Zone Depot", city: "Kolkata", lat: 22.5726, lng: 88.3639, capacity: 20000 },
-    { id: "BR005", name: "West Coast Facility", city: "Pune", lat: 18.5204, lng: 73.8567, capacity: 22000 },
-    { id: "BR006", name: "Northern Plains Hub", city: "Lucknow", lat: 26.8467, lng: 80.9462, capacity: 18000 },
-    { id: "BR007", name: "Southern Gateway", city: "Bangalore", lat: 12.9716, lng: 77.5946, capacity: 28000 },
-    { id: "BR008", name: "Western Logistics", city: "Ahmedabad", lat: 23.0225, lng: 72.5714, capacity: 20000 },
+    { id: "B001", name: "Central Warehouse", city: "Mumbai", lat: 19.076, lng: 72.8777, capacity: 50000 },
+    { id: "B002", name: "North District Hub", city: "Delhi", lat: 28.6139, lng: 77.209, capacity: 30000 },
+    { id: "B003", name: "South Regional Center", city: "Chennai", lat: 13.0827, lng: 80.2707, capacity: 25000 },
+    { id: "B004", name: "East Zone Depot", city: "Kolkata", lat: 22.5726, lng: 88.3639, capacity: 20000 },
+    { id: "B005", name: "West Coast Facility", city: "Pune", lat: 18.5204, lng: 73.8567, capacity: 22000 },
+    { id: "B006", name: "Northern Plains Hub", city: "Lucknow", lat: 26.8467, lng: 80.9462, capacity: 18000 },
+    { id: "B007", name: "Southern Gateway", city: "Bangalore", lat: 12.9716, lng: 77.5946, capacity: 28000 },
+    { id: "B008", name: "Western Logistics", city: "Ahmedabad", lat: 23.0225, lng: 72.5714, capacity: 20000 },
 ];
 
 const ROUTE_COLORS = ["#3B82F6", "#10B981", "#F59E0B", "#EF4444", "#8B5CF6", "#EC4899"];

@@ -52,8 +52,8 @@ async def get_sales_history(
     df = pd.DataFrame(records)
     df["date"] = pd.to_datetime(df["date"])
     df = df.sort_values("date").reset_index(drop=True)
-    return df[["date", "sales", "inventory_level"]]
-
+    df = df.rename(columns={"sales_quantity": "sales"}) 
+    return df[["date", "sales"]]
 
 def preprocess_for_prophet(df: pd.DataFrame) -> pd.DataFrame:
     """

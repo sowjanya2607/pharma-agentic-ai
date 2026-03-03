@@ -69,7 +69,7 @@ async def get_alerts(
                     AlertItem(
                         id=a.get("id", a.get("alert_id", "")),
                         timestamp=timestamp,
-                        severity=AlertSeverity(a.get("severity", "info")),
+                        severity=AlertSeverity(a.get("severity", "info").lower()),
                         category=a.get("category", ""),
                         title=a.get("title", ""),
                         message=a.get("message", ""),
@@ -80,9 +80,9 @@ async def get_alerts(
             except Exception as parse_err:
                 logger.warning(f"Failed to parse alert: {parse_err}")
 
-        critical = sum(1 for a in alerts if a.severity == AlertSeverity.CRITICAL)
-        warning = sum(1 for a in alerts if a.severity == AlertSeverity.WARNING)
-        info = sum(1 for a in alerts if a.severity == AlertSeverity.INFO)
+        critical = sum(1 for a in alerts if a.severity == AlertSeverity.critical)
+        warning = sum(1 for a in alerts if a.severity == AlertSeverity.warning)
+        info = sum(1 for a in alerts if a.severity == AlertSeverity.info)
 
         return AlertsResponse(
             alerts=alerts,

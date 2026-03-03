@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Vite temp
+*.timestamp-*.mjs
+
+# OS
+.DS_Store
+Thumbs.db
